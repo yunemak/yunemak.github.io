@@ -8,18 +8,6 @@ const Navbar = () => {
 				<ul className={styles.ul}>
 					<li className={styles.li}>
 						<NavLink className={styles.menuLink} to="/">
-							Home
-						</NavLink>
-					</li>
-
-					<li className={styles.li}>
-						<NavLink className={styles.menuLink} to="/docs">
-							Docs
-						</NavLink>
-					</li>
-
-					<li className={styles.li}>
-						<NavLink className={styles.menuLink} to="/about">
 							About
 						</NavLink>
 					</li>
