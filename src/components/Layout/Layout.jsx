@@ -8,7 +8,7 @@ const Layout = () => {
 	return (
 		<>
 			<Navbar />
-			<main>
+			<main className={styles.mainContainer}>
 				<Outlet />
 			</main>
 			<Footer />

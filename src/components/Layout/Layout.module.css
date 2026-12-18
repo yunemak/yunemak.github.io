@@ -1,6 +1,6 @@
 /* Layout.module.css */
 
-main {
+.mainContainer {
 	display: flex;
 	flex-direction: column;
 	gap: 50px;
