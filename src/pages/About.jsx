@@ -1,6 +1,6 @@
 import Hero from "@/components/Hero/Hero.jsx";
 
-const Home = () => {
+const About = () => {
 	return (
 		<>
 			<Hero />
@@ -8,4 +8,4 @@ const Home = () => {
 	);
 };
 
-export default Home;
+export default About;
