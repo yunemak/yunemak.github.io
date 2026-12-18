@@ -2,5 +2,11 @@
 	margin: 0 50px;
 	display: grid;
 	grid-template-columns: 1fr 1fr;
+	justify-content: center;
 	gap: 50px;
+}
+
+.gridContainer > div {
+	background-color: var(--color-blue-light);
+	padding: 50px;
 }
