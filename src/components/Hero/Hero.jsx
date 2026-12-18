@@ -7,6 +7,14 @@ import styles from "./Hero.module.css";
 const Hero = () => {
 	return (
 		<section className={styles.hero}>
+			<div className={styles.intro}>
+				<h1>Hello, I'm Yunus Emre.</h1>
+				<p>
+					I am a senior mathematical engineering student at İstanbul
+					Technical University. I
+				</p>
+			</div>
+
 			<div className={styles.profile}>
 				<img
 					src={profileImg}

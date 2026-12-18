@@ -6,13 +6,13 @@ import styles from "./Layout.module.css";
 
 const Layout = () => {
 	return (
-		<div className={styles.root}>
+		<>
 			<Navbar />
 			<main>
 				<Outlet />
 			</main>
 			<Footer />
-		</div>
+		</>
 	);
 };
 

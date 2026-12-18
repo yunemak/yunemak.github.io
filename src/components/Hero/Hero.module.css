@@ -1,13 +1,18 @@
 .hero {
 	margin: 0 50px;
 	display: flex;
-	flex-direction: column;
+	justify-content: center;
 	align-items: center;
-	gap: 20px;
+	gap: 50px;
+}
+
+.intro {
+	flex: 6;
 }
 
 .profile {
-	max-width: 300px;
+	flex: 4;
+	max-width: 500px;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
