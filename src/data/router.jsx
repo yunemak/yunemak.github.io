@@ -19,10 +19,6 @@ export const router = createBrowserRouter([
 				element: <Home />,
 			},
 			{
-				path: "about",
-				element: <About />,
-			},
-			{
 				path: "docs",
 				element: <Docs />,
 			},

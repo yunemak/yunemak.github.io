@@ -1,15 +1,13 @@
 .hero {
 	margin: 0 50px;
-	display: grid;
-	grid-template-columns: 7fr 3fr;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
 	gap: 20px;
 }
 
-.game {
-	background-color: black;
-}
-
 .profile {
+	max-width: 300px;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
@@ -43,8 +41,5 @@
 	}
 	.profile {
 		order: -1;
-	}
-	.game {
-		height: 500px;
 	}
 }

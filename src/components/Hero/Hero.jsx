@@ -7,15 +7,6 @@ import styles from "./Hero.module.css";
 const Hero = () => {
 	return (
 		<section className={styles.hero}>
-			<div className={styles.game}>
-				<canvas id="game-canvas"></canvas>
-
-				<div className={styles.gameControls}>
-					<span>A D / ← → Move</span>
-					<span>Space Jump</span>
-				</div>
-			</div>
-
 			<div className={styles.profile}>
 				<img
 					src={profileImg}
