@@ -1,11 +1,22 @@
-import { Outlet } from "react-router";
+import { Link, Outlet } from "react-router";
+import styles from "./App.module.css";
 
 function App() {
 	return (
-		<main>
-			App
-			<Outlet />
-		</main>
+		<>
+			<nav className={styles.menu}>
+				<Link to="/" className={styles.link}>
+					Home
+				</Link>
+				<Link to="Projects" className={styles.link}>
+					Projects
+				</Link>
+			</nav>
+			<main>
+				App
+				<Outlet />
+			</main>
+		</>
 	);
 }
 

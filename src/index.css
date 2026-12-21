@@ -1,3 +1,8 @@
+:root {
+	--color-background-white: #f1f3f5;
+	--color-widget-white: #ffffff;
+}
+
 * {
 	box-sizing: border-box;
 	padding: 0;
@@ -5,5 +10,6 @@
 }
 
 body {
+	font-family: Intel;
 	background-color: white;
 }
