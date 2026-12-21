@@ -1,7 +1,0 @@
-/* Layout.module.css */
-
-.mainContainer {
-	display: flex;
-	flex-direction: column;
-	gap: 50px;
-}
