@@ -1,0 +1,31 @@
+.home {
+	display: flex;
+	flex-direction: column;
+	gap: 50px;
+}
+
+.widget {
+	display: grid;
+	grid-template-columns: 1fr max-content;
+
+	gap: 50px;
+}
+
+.widget > div {
+	border-radius: 10px;
+	padding: 50px;
+	background-color: var(--color-widget-white);
+	box-shadow: 0 0 16px 4px rgba(0, 0, 0, 0.08);
+}
+
+.textContainer,
+.imgContainer {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.imgContainer img {
+	height: 100%;
+	max-height: 300px;
+}

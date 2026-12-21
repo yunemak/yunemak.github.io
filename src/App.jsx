@@ -13,7 +13,6 @@ function App() {
 				</Link>
 			</nav>
 			<main>
-				App
 				<Outlet />
 			</main>
 		</>
