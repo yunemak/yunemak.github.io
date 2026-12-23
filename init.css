@@ -1,0 +1,21 @@
+:root {
+	--color-white: #fff;
+	--color-white-background: #fafaf8;
+	--color-grey: #d9d9d9;
+	--color-black: #000;
+}
+
+* {
+	box-sizing: border-box;
+	padding: 0;
+	margin: 0;
+}
+
+li {
+	list-style-type: none;
+}
+
+a {
+	color: black;
+	text-decoration: none;
+}
