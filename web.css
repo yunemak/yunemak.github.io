@@ -1,3 +1,32 @@
 /* web.css */
 @import url("css/init.css");
 @import url("css/common.css");
+
+/* Common */
+.img-container {
+	border-radius: var(--radius);
+	height: 100%;
+	border: 2px solid var(--color-black);
+}
+
+.img-container img {
+	border-radius: var(--radius);
+	height: 100%;
+}
+
+#todo-list {
+	width: 80%;
+	height: 400px;
+	/* Layout */
+	display: flex;
+	gap: var(--gap);
+}
+
+#todo-list p {
+	flex: 1;
+}
+
+#todo-list li {
+	margin-left: 20px;
+	list-style-type: disc;
+}
