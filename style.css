@@ -9,11 +9,12 @@ body {
 	min-height: 1000px;
 }
 
-nav {
+#main-menu {
 	display: flex;
+	box-shadow: var(--shadow);
 }
 
-ul {
+#main-menu ul {
 	flex: 1;
 	height: 80px;
 	background-color: var(--color-white);
