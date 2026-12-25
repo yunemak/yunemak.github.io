@@ -60,3 +60,26 @@ There are 2 possible vertical layouts:
 ```
 
 **widget** elements must be centered
+
+### Template Code
+
+```html
+<section id="" class="widget">
+	<a href="" class="img-container">
+		<img src="images/" />
+	</a>
+	<div class="content">
+		<div class="content-flex">
+			<h2>Header</h2>
+			<p>cont</p>
+			<ul>
+				<li></li>
+			</ul>
+		</div>
+		<div class="link-container">
+			<a class="link link-github" href="">Github</a>
+			<a class="link link-demo" href="">Demo</a>
+		</div>
+	</div>
+</section>
+```
