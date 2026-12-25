@@ -51,7 +51,8 @@
 }
 
 /* Todo list */
-#todo-list {
+#todo-list,
+#browser-sql {
 	min-height: 400px;
 	width: 80%;
 	/* Layout */
