@@ -59,6 +59,7 @@ body {
 }
 
 #profile-img-container {
+	width: min(320px, 100%);
 }
 
 #profile-img {
