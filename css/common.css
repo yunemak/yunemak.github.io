@@ -72,4 +72,8 @@ footer a {
 	box-shadow: var(--shadow);
 	background-color: var(--color-white);
 	padding: var(--padding);
+	/* Layout */
+	display: flex;
+	justify-content: center;
+	gap: var(--gap);
 }
