@@ -4,19 +4,7 @@
 
 /* Todo list */
 #todo-list,
-#browser-sql {
+#browser-sql,
+#movie-market {
 	width: 80%;
-}
-
-
-
-@media (max-width: 1500px) {
-	.widget {
-		flex-wrap: wrap;
-	}
-}
-
-@media (max-width: 1000px) {
-	.img-container {
-	}
 }
