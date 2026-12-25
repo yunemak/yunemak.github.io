@@ -51,11 +51,10 @@ body {
 
 #hero-text {
 	min-width: 350px;
-	flex: 3;
+	flex: 1;
 }
 
 #profile-img-container {
-	flex: 1;
 }
 
 #profile-img {
@@ -69,7 +68,7 @@ body {
 	width: 80%;
 	/* Layout */
 	display: flex;
-	gap: var(--padding);
+	gap: var(--gap);
 }
 
 #skills-widget,
