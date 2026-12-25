@@ -33,6 +33,10 @@ nav ul {
 	gap: 48px;
 }
 
+nav a {
+	padding: var(--padding);
+}
+
 /* Main */
 main {
 	flex: 1;

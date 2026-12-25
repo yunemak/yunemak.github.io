@@ -32,6 +32,7 @@
 	width: 80%;
 	/* Layout */
 	display: flex;
+	flex-wrap: wrap;
 	gap: var(--gap);
 }
 
@@ -72,19 +73,8 @@
 }
 
 @media (max-width: 1000px) {
-	/* Hero */
-	#hero {
-		flex-direction: column;
-	}
-
 	#profile-img-container {
 		order: -1;
-	}
-
-	/*  Skills Education Widget */
-	#skills-education-container {
-		flex-direction: column;
-		gap: var(--gap);
 	}
 }
 
