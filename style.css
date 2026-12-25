@@ -46,12 +46,8 @@ main {
 
 /* Hero */
 #hero {
-	border-radius: var(--radius);
-	box-shadow: var(--shadow);
 	min-height: 320px;
-	background-color: var(--color-white);
 	width: 80%;
-	padding: var(--padding);
 	/* Layout */
 	display: flex;
 	flex-wrap: wrap;
@@ -73,21 +69,13 @@ main {
 	border-radius: 16px;
 }
 
-/* Skills Education Widget */
-#skills-education-widget {
+/* Skills Education */
+#skills-education-container {
 	min-height: 200px;
 	width: 80%;
 	/* Layout */
 	display: flex;
 	gap: var(--gap);
-}
-
-#skills-widget,
-#education-widget {
-	border-radius: var(--radius);
-	background-color: var(--color-white);
-	box-shadow: var(--shadow);
-	padding: var(--padding);
 }
 
 #skills-widget {
@@ -158,7 +146,7 @@ main {
 	}
 
 	/*  Skills Education Widget */
-	#skills-education-widget {
+	#skills-education-container {
 		flex-direction: column;
 		gap: var(--gap);
 	}
