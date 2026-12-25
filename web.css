@@ -6,14 +6,13 @@
 .img-container {
 	display: flex;
 	justify-content: center;
-	height: 400px;
 }
 
 .img-container img {
 	border-radius: var(--radius);
 	border: 2px solid var(--color-black);
 	border-radius: var(--radius);
-	height: 100%;
+	width: 100%;
 }
 
 .link-container {
