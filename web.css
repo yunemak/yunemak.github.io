@@ -2,18 +2,13 @@
 @import url("css/init.css");
 @import url("css/common.css");
 
-
-
 /* Todo list */
 #todo-list,
 #browser-sql {
 	width: 80%;
 }
 
-#todo-list li {
-	margin-left: 20px;
-	list-style-type: disc;
-}
+
 
 @media (max-width: 1500px) {
 	.widget {

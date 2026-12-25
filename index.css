@@ -4,7 +4,6 @@
 
 /* Hero */
 #hero {
-	min-height: 320px;
 	width: 80%;
 	/* Layout */
 	display: flex;

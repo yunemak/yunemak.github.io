@@ -113,6 +113,11 @@ footer a {
 	align-self: center;
 }
 
+.content li {
+	margin-left: 20px;
+	list-style-type: disc;
+}
+
 /* Link Buttons */
 .link-container {
 	align-self: flex-end;
