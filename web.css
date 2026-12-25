@@ -6,6 +6,7 @@
 .img-container {
 	display: flex;
 	justify-content: center;
+	align-items: center;
 }
 
 .img-container img {
@@ -65,13 +66,11 @@
 
 @media (max-width: 1500px) {
 	.widget {
-		flex-direction: column;
 		flex-wrap: wrap;
 	}
 }
 
 @media (max-width: 1000px) {
 	.img-container {
-		height: 200px;
 	}
 }
