@@ -4,6 +4,7 @@
 
 /* Common */
 .img-container {
+	flex: 1;
 	border-radius: var(--radius);
 	height: 100%;
 	border: 2px solid var(--color-black);
@@ -41,14 +42,20 @@
 	/* Layout */
 	display: flex;
 	flex-direction: column;
-	justify-content: center;
-	gap: var(--gap);
+	gap: var(--padding);
+}
+
+.content-flex h2 {
+	align-self: center;
+}
+
+.widget {
+	height: 400px;
 }
 
 /* Todo list */
 #todo-list {
 	width: 80%;
-	height: 400px;
 	/* Layout */
 	display: flex;
 	gap: var(--gap);
@@ -57,4 +64,11 @@
 #todo-list li {
 	margin-left: 20px;
 	list-style-type: disc;
+}
+
+@media (max-width: 1250px) {
+	.widget {
+		flex-direction: column;
+		flex-wrap: wrap;
+	}
 }
