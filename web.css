@@ -4,13 +4,14 @@
 
 /* Common */
 .img-container {
-	flex: 1;
-	border-radius: var(--radius);
-	height: 100%;
-	border: 2px solid var(--color-black);
+	display: flex;
+	justify-content: center;
+	height: 400px;
 }
 
 .img-container img {
+	border-radius: var(--radius);
+	border: 2px solid var(--color-black);
 	border-radius: var(--radius);
 	height: 100%;
 }
@@ -49,12 +50,9 @@
 	align-self: center;
 }
 
-.widget {
-	height: 400px;
-}
-
 /* Todo list */
 #todo-list {
+	min-height: 400px;
 	width: 80%;
 	/* Layout */
 	display: flex;
@@ -66,9 +64,14 @@
 	list-style-type: disc;
 }
 
-@media (max-width: 1250px) {
+@media (max-width: 1500px) {
 	.widget {
 		flex-direction: column;
 		flex-wrap: wrap;
+	}
+}
+
+@media (max-width: 1000px) {
+	.img-container .widget {
 	}
 }
