@@ -1,3 +1,4 @@
+/* style.css */
 @import url("./init.css");
 
 body {
@@ -11,7 +12,7 @@ body {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	gap: 48px;
+	gap: var(--gap);
 }
 
 /* Menu */
@@ -35,7 +36,7 @@ body {
 
 /* Hero */
 #hero {
-	border-radius: 16px;
+	border-radius: var(--radius);
 	box-shadow: var(--shadow);
 	min-height: 320px;
 	background-color: var(--color-white);
@@ -62,12 +63,43 @@ body {
 	max-height: 320px;
 }
 
-@media (max-width: 900px) {
+/* Skills Education Widget */
+#skills-education-widget {
+	min-height: 320px;
+	width: 80%;
+	/* Layout */
+	display: flex;
+	gap: var(--padding);
+}
+
+#skills-widget,
+#education-widget {
+	border-radius: var(--radius);
+	background-color: var(--color-white);
+	box-shadow: var(--shadow);
+}
+
+#skills-widget {
+	flex: 3;
+}
+
+#education-widget {
+	flex: 5;
+}
+
+@media (max-width: 1000px) {
+	/* Hero */
 	#hero {
 		flex-direction: column;
 	}
 
 	#profile-img-container {
 		order: -1;
+	}
+
+	/*  Skills Education Widget */
+	#skills-education-widget {
+		flex-direction: column;
+		gap: var(--gap);
 	}
 }
