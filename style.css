@@ -7,9 +7,17 @@ body {
 
 #root {
 	min-height: 1000px;
+	/* Layout */
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 48px;
 }
 
+/* Menu */
 #main-menu {
+	align-self: stretch;
+	/* Layout */
 	display: flex;
 	box-shadow: var(--shadow);
 }
@@ -23,4 +31,43 @@ body {
 	justify-content: center;
 	align-items: center;
 	gap: 48px;
+}
+
+/* Hero */
+#hero {
+	border-radius: 16px;
+	box-shadow: var(--shadow);
+	min-height: 320px;
+	background-color: var(--color-white);
+	width: 80%;
+	padding: var(--padding);
+	/* Layout */
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--padding);
+}
+
+#hero-text {
+	min-width: 350px;
+	flex: 3;
+}
+
+#profile-img-container {
+	flex: 1;
+}
+
+#profile-img {
+	border-radius: 16px;
+	max-height: 320px;
+}
+
+@media (max-width: 900px) {
+	#hero {
+		flex-direction: column;
+	}
+
+	#profile-img-container {
+		order: -1;
+	}
 }
