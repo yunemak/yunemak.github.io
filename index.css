@@ -1,48 +1,6 @@
-/* style.css */
+/* index.css */
 @import url("./init.css");
-
-body {
-	background-color: var(--color-white-background);
-	font-size: 16px;
-	min-height: 100vh;
-	/* Layout */
-	display: flex;
-}
-
-#root {
-	/* Layout */
-	display: flex;
-	flex-direction: column;
-	gap: var(--gap);
-}
-
-main {
-	flex: 1;
-	/* Layout */
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: var(--gap);
-}
-
-/* Menu */
-#main-menu {
-	align-self: stretch;
-	/* Layout */
-	display: flex;
-	box-shadow: var(--shadow);
-}
-
-#main-menu ul {
-	flex: 1;
-	height: 80px;
-	background-color: var(--color-white);
-	/* Layout */
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	gap: 48px;
-}
+@import url("./common.css");
 
 /* Hero */
 #hero {
@@ -110,29 +68,6 @@ main {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-}
-
-/* Footer */
-#footer {
-	padding: var(--padding);
-	box-shadow: var(--shadow);
-	background-color: var(--color-white);
-	align-self: stretch;
-	/* Layout */
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	flex-wrap: wrap;
-}
-
-#footer ul {
-	display: flex;
-	flex-wrap: wrap;
-	gap: var(--padding);
-}
-
-#footer a {
-	color: grey;
 }
 
 @media (max-width: 1000px) {
