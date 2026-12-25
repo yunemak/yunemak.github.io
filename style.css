@@ -4,14 +4,19 @@
 body {
 	background-color: var(--color-white-background);
 	font-size: 16px;
+	min-height: 100vh;
 	/* Layout */
 	display: flex;
-	min-height: 100vh;
+}
+
+#root {
+	/* Layout */
+	display: flex;
 	flex-direction: column;
 	gap: var(--gap);
 }
 
-#root {
+main {
 	flex: 1;
 	/* Layout */
 	display: flex;
