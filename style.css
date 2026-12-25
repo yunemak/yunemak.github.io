@@ -65,7 +65,7 @@ body {
 
 /* Skills Education Widget */
 #skills-education-widget {
-	min-height: 320px;
+	min-height: 200px;
 	width: 80%;
 	/* Layout */
 	display: flex;
@@ -96,6 +96,38 @@ body {
 
 #education-widget {
 	flex: 5;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--padding);
+}
+
+#education-widget > div {
+	display: flex;
+	justify-content: center;
+	gap: var(--padding);
+}
+
+/* Footer */
+#footer {
+	padding: var(--padding);
+	box-shadow: var(--shadow);
+	background-color: var(--color-white);
+	align-self: stretch;
+	/* Layout */
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+#footer ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--padding);
+}
+
+#footer a {
+	color: grey;
 }
 
 @media (max-width: 1000px) {
