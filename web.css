@@ -72,6 +72,7 @@
 }
 
 @media (max-width: 1000px) {
-	.img-container .widget {
+	.img-container {
+		height: 200px;
 	}
 }
