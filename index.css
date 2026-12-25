@@ -1,6 +1,6 @@
 /* index.css */
-@import url("./init.css");
-@import url("./common.css");
+@import url("css/init.css");
+@import url("css/common.css");
 
 /* Hero */
 #hero {
