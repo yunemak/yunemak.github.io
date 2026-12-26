@@ -73,6 +73,10 @@
 }
 
 @media (max-width: 1000px) {
+	#hero {
+		flex-direction: column;
+	}
+
 	#profile-img-container {
 		order: -1;
 	}
