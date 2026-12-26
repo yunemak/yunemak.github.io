@@ -82,7 +82,13 @@
 	}
 }
 
-@media (max-width: 600px) {
+@media (max-width: 750px) {
+	#skills-education-container {
+		flex-direction: column;
+	}
+}
+
+@media (max-width: 1250px) {
 	#education-widget li {
 		display: flex;
 		flex-direction: column;
