@@ -4,7 +4,7 @@
 
 /* Hero */
 #hero {
-	width: 80%;
+	width: 80vw;
 	/* Layout */
 	display: flex;
 	flex-wrap: wrap;
@@ -29,7 +29,7 @@
 /* Skills Education */
 #skills-education-container {
 	min-height: 200px;
-	width: 80%;
+	width: 80vw;
 	/* Layout */
 	display: flex;
 	flex-wrap: wrap;
@@ -72,6 +72,43 @@
 	align-items: center;
 }
 
+/* Certifications */
+
+#certifications-container {
+	width: 80%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: var(--padding);
+}
+
+#certifications {
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--padding);
+	justify-content: center;
+}
+
+.certification {
+	display: block;
+	max-width: 200px;
+}
+
+.certification img {
+	width: 100%;
+}
+
+@media (max-width: 1250px) {
+	#education-widget li {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+}
+
 @media (max-width: 1000px) {
 	#hero {
 		flex-direction: column;
@@ -88,11 +125,13 @@
 	}
 }
 
-@media (max-width: 1250px) {
-	#education-widget li {
-		display: flex;
-		flex-direction: column;
-		justify-content: center;
-		align-items: center;
+@media (max-width: 400px) {
+	#skills-widget,
+	#education-widget {
+		width: 80vw;
+	}
+
+	#education-widget > div {
+		gap: 4px;
 	}
 }
