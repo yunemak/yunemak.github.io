@@ -1,3 +1,14 @@
 /* data-science.css */
 @import url("css/init.css");
 @import url("css/common.css");
+
+#other-accounts {
+	width: 80vw;
+}
+
+.account-link {
+	font-weight: bold;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
